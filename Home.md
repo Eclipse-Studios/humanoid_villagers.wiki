@@ -1,7 +1,7 @@
 Welcome to the [Humanoid Villagers](https://modrinth.com/datapack/humanoid-villagers) datapack/mod wiki!
 Here you will be able to check out every piece of information you will ever need about this project.
 
-You can start by checking the [Table of Contents](https://github.com/Eclipse-Studios/humanoid-villagers/wiki/Table-of-Contents)'s page to see every aspect the wiki covers.
+You can start by checking the [Table of Contents](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/Table-of-Contents)'s page to see every aspect the wiki covers.
 
 
 
