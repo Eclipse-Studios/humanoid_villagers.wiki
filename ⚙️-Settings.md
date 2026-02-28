@@ -1,0 +1,1 @@
+This page is a WIP! In the mean time, check out [this](https://github.com/ElGeroIngles/humanoid-villagers/blob/main/README.md).
