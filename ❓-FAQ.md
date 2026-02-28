@@ -1,0 +1,23 @@
+#### Q: Why the villagers (humans) don't have their texture?
+
+A: If you are using the datapack version you also NEED to use the resourcepack, go to "[Versions](https://modrinth.com/datapack/humanoid-villagers/versions)" > Click on the version you are using > Download the resourcepack. If you are instead using the mod version you don't need to use it, but if you are having problems, maybe download it and use it in top of your `Enabled Resourcepacks` list.
+
+#### Q: Doesn't seems like it has compatibility with JEI/REI...!
+
+A: Sadly, those type of mods don't add support for datapacks to add new things to their menus, so that's why this wiki exist, to try to cover every possible piece of information you may need about this project that isn't available in-game and more!
+
+#### Q: Does this datapack work on older/newer versions?
+
+A: This datapack doesn't work on older versions than 1.21.9, this is because all of the new Mannequin entity added in that version which this datapack 100% relies on. So, sadly this datapack won't be backported to older versions.
+
+#### Q: Can I modify the datapack and redistribute it?
+
+A: Yes you can, but only if you say who the original creator is ([Eclipse Studios](https://discord.gg/X2NTE7hkq8)) and if you link the [original Modrinth page](https://modrinth.com/datapack/humanoid-villagers) somewhere noticeable in the project. And you need to specify **CLEARLY** in your project that it is a modified version of ours.
+
+#### Q: Are you guys going to make more datapacks?
+
+A: Of course! The team is working on new projects from time to time. For more updates on our future datapacks join [our discord server](https://discord.gg/X2NTE7hkq8)!
+
+#### Q: Is this datapack compatible with other datapacks?
+
+A: Yes, this datapack follows the [Smithed](https://wiki.smithed.dev/conventions/) conventions to ensure datapack compatibility.
