@@ -1,0 +1,5 @@
+- Villagers will now show up as Players (Humans).
+- Humans have their names and skins randomized.
+- Humans can conversate with each other and with the player.
+- All names, skins and conversation can be fully expanded on using other datapacks.
+- Humans will perform some animations in certain scenarios (ex: when facing a player or another human they will double crouch, and more!).
