@@ -1,0 +1,2 @@
+- Team: [Eclipse Studios](https://discord.gg/X2NTE7hkq8)
+    - Main dev: [@ElGeroIngles](https://modrinth.com/user/ElGeroIngles)
