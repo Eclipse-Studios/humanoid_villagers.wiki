@@ -174,7 +174,7 @@ Replace:
 - `pools/conversations/3`: With the path to your `.mcfunction` file with the new conversations.
 
 # Final: Upload you Addon!
-You can publish your Addon in, for example, Modrinth. It is recommended that all Addons follow the same name conventions so anyone can find them easier, so follow:
+You can publish your Addon in, for example, [Modrinth](https://modrinth.com/). It is recommended that all Addons follow the same name conventions so anyone can find them easier, so follow:
 `[HUMVIL] <name>`
 
 And replace `<name>` with the name of your addon, preferably naming it as what it adds. For example, if I make an Addon that adds new mexican names I would name my addon: `[HUMVIL] Mexican Names Addon`.
