@@ -172,3 +172,16 @@ Then, to make the datapack use this new conversations go to the corresponding `.
 Replace:
 - `my_namespace`: With the namespace you chose.
 - `pools/conversations/3`: With the path to your `.mcfunction` file with the new conversations.
+
+# Final: Upload you Addon!
+You can publish your Addon in, for example, Modrinth. It is recommended that all Addons follow the same name conventions so anyone can find them easier, so follow:
+`[HUMVIL] <name>`
+
+And replace `<name>` with the name of your addon, preferably naming it as what it adds. For example, if I make an Addon that adds new mexican names I would name my addon: `[HUMVIL] Mexican Names Addon`.
+
+Obvioulsy, this is just a recommendation, you can name your Addon as whatever you want, but following this conventions is recommended as it allows for people that are looking for Addons to find them more easily.
+
+Feel free to share your Addons in our [discord server](https://discord.gg/4pYjW9btNc) so we can see your creations!
+
+# Help
+If you are having problems making your own Addon, reach out to us in our [discord server](https://discord.gg/4pYjW9btNc)!
