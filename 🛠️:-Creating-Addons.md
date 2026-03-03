@@ -1,0 +1,120 @@
+Here you can find a in-depth guide about how to make a datapack that adds new skins, names and conversations to this project!
+
+# First: Create a Datapack
+You would need to create a datapack for the minecraft version you would like this addon to be available (1.21.9+), I suggest following the following structure:
+
+```
+My Addon Datapack/
+├── pack.mcmeta
+└── data/
+    ├── my_namespace/
+    │   └── function/
+    │       └── pools/
+    │           ├── conversations/
+    │           │   ├── 1.mcfunction
+    │           │   ├── 2.mcfunction
+    │           │   ├── 3.mcfunction
+    │           │   ├── 4.mcfunction
+    │           │   └── 5.mcfunction
+    │           ├── names/
+    │           │   ├── female.mcfunction
+    │           │   └── male.mcfunction
+    │           └── skins/
+    │               ├── male/
+    │               │   ├── wide.mcfunction
+    │               │   └── slim.mcfunction
+    │               └── female/
+    │                   ├── wide.mcfunction
+    │                   └── slim.mcfunction
+    └── humvil/
+        └── tags/
+            └── functions/
+                └── pool/
+                    ├── conversations/
+                    │   ├── 1_participant.json
+                    │   ├── 2_participant.json
+                    │   ├── 3_participant.json
+                    │   ├── 4_participant.json
+                    │   └── 5_participant.json
+                    ├── names/
+                    │   ├── all.json
+                    │   ├── male.json
+                    │   └── female.json
+                    └── skins/
+                        ├── both/
+                        │   ├── slim.json
+                        │   └── wide.json
+                        ├── male/
+                        │   ├── both.json
+                        │   ├── slim.json
+                        │   └── wide.json
+                        └── female/
+                            ├── both.json
+                            ├── slim.json
+                            └── wide.json
+```
+Obviously, you only need to follow the structure you need, for example, if you only want to add names you don't need to also create the other folders and files.
+
+The folder `my_namespace` need to be named as a namespace, in other words, like an id that no other datapack *should* also use (no spaces nor caps), so think in something unique. For example, the namespace for this datapack is `humvil`, so you could for example use `humvil_mex_names` if your addon adds mexican names (you get the idea).
+
+# Second: Add your custom content
+
+## Adding new names:
+To add new names, go to your `.mcfunction` file that will add the new names and you would need to add your new names to the `humvil:pool names` storage array as `SNBT`, this is an example:
+
+```mcfunction
+# my_namespace:pool/names/male
+# Expected:
+# humvil:pool names --> Array of names
+
+# Add names to the pool:
+data modify storage humvil:pool names append value '{translate:"names.foo.male.1"}'
+data modify storage humvil:pool names append value '{text:"Gary"}'
+```
+
+> [!WARNING]  
+> To add new names ALWAYS append to "humvil:pool names", never override its contents. If you want ONLY your custom names to appear, then first clear the array and then append to it.
+
+You can use both plain text and `SNBT` (even with translations if you want to).
+
+Then, to make the datapack use this new names go to the corresponding `.json` file inside the `humvil` namespace, for example, if you have added new male names go to `humvil/tags/function/pool/names/male.json`, and paste the following code:
+```json
+{
+    "replace": false,
+    "values": [
+        "my_namespace:pool/names/male"
+    ]
+}
+```
+Replace:
+- `my_namespace`: With the namespace you chose.
+- `pool/names/male`: With the path to your `.mcfunction` file with the new names.
+
+## Adding new skins:
+To add new skins, go to your `.mcfunction` file that will add the new skins and you would need to add your new skins to the `humvil:pool skins` storage array as a path to the skin file in a resourcepack or with its profile, this is an example:
+
+```mcfunction
+# my_namespace:pool/skins/male/slim
+# Expected:
+# humvil:pool skins --> Array of textures
+
+# Add skins to the pool (first using a texture file and second without):
+data modify storage humvil:pool skins append value 'texture:"foo:path/to/texture/without/the/png/extension"'
+data modify storage humvil:pool skins append value 'id:[I;-2095468200,-46704017,-1371613937,1122824981],properties:[{name:"textures",value:"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTFmZTRiYWJkNzVjMjhkYmVhY2ExNGE5Y2I0MmQyM2NlODgzZWEzMzA5NzM4NGRlNDU2Y2Q2NjU5MTI2OGIifX19"}]'
+```
+
+> [!WARNING]  
+> To add new skins ALWAYS append to "humvil:pool skins", never override its contents. If you want ONLY your custom skins to appear, then first clear the array and then append to it.
+
+Then, to make the datapack use this new skins go to the corresponding `.json` file inside the `humvil` namespace, for example, if you have added new male slim skins go to `humvil/tags/function/pool/skins/male/slim.json`, and paste the following code:
+```json
+{
+    "replace": false,
+    "values": [
+        "my_namespace:pool/skins/male/slim"
+    ]
+}
+```
+Replace:
+- `my_namespace`: With the namespace you chose.
+- `pool/skins/male/slim`: With the path to your `.mcfunction` file with the new skins.
