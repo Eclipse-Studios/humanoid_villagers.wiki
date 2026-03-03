@@ -118,3 +118,57 @@ Then, to make the datapack use this new skins go to the corresponding `.json` fi
 Replace:
 - `my_namespace`: With the namespace you chose.
 - `pool/skins/male/slim`: With the path to your `.mcfunction` file with the new skins.
+
+## Adding new conversations:
+To add new conversations, go to your `.mcfunction` file that will add the new conversations (use the corresponding file according to the number of participants a conversation can have, the minimum is 1 and the maximum is 5, both included), this is an example with just 3 participants:
+
+```mcfunction
+# my_namespace:pools/conversations/3
+# @s is a player who will hear the conversation
+# @n[tag=humvil.conversation.api.participant,tag=humvil.conversation.participant.1.this] ---> Participant 1
+# @n[tag=humvil.conversation.api.participant,tag=humvil.conversation.participant.2.this] ---> Participant 2
+# @n[tag=humvil.conversation.api.participant,tag=humvil.conversation.participant.3.this] ---> Participant 3
+
+# Expected:
+# humvil:pool conversations --> Array of conversations
+
+# Add conversations to the pool:
+data modify storage humvil:pool conversations append value [{"participant": 1,"text": "'Hello World!'"},{"participant": 2,"text": "'Bye World!'"},{"participant": 3,"text": "'I like Apples :)'"}]
+data modify storage humvil:pool conversations append value [{"participant":1,"text":"{translate:'names.humvil.conversation.1.participants.3.line.1'}"},{"participant":2,"text":"{translate:'names.humvil.conversation.1.participants.3.line.2',with:[{selector:'@s'}]}"},{"participant":3,"text":"{translate:'names.humvil.conversation.1.participants.3.line.3',with:[{selector:'@n[tag=humvil.conversation.api.participant,tag=humvil.conversation.participant.2.this]'}]}"}]
+data modify storage humvil:pool conversations append value [{"participant":1,"text":"{translate:'names.humvil.conversation.2.participants.3.line.1'}"},{"participant":2,"text":"{translate:'names.humvil.conversation.2.participants.3.line.2',with:[{selector:'@s'}]}"},{"participant":3,"text":"{translate:'names.humvil.conversation.2.participants.3.line.3'}"}]
+
+# Example of a conversation layout:
+# [
+#         {
+#             "participant": 1,
+#             "text": "'Hello World!'"
+#         },
+#         {
+#             "participant": 2,
+#             "text": "'Bye World!'"
+#         }
+#     ]
+# }
+# "humvil:pool conversations": An array containing every line of the dialog
+# ├── participant: Which participant will say that line
+# └── text: The actual line to say
+```
+
+> [!WARNING]  
+> To add new conversations ALWAYS append to "humvil:pool conversations", never override its contents. If you want ONLY your custom conversations to appear, then first clear the array and then append to it.
+
+You can use both plain text and `SNBT` (even with translations if you want to).
+
+Then, to make the datapack use this new conversations go to the corresponding `.json` file inside the `humvil` namespace, for example, if you have added new conversations with just 3 participants go to `humvil/tags/function/pool/conversations/3_participant.json`, and paste the following code:
+```json
+{
+    "replace": false,
+    "values": [
+      "my_namespace:pools/conversations/3"
+    ]
+}
+
+```
+Replace:
+- `my_namespace`: With the namespace you chose.
+- `pools/conversations/3`: With the path to your `.mcfunction` file with the new conversations.
