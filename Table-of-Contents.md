@@ -9,6 +9,9 @@ All of the features that the project offers!
 #### [❓ FAQ](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%E2%9D%93-FAQ)
 Some frequently asked questions you may need!
 
+### 🛠️: Creating Addons
+Learn how you can add your custom names, skins and conversations to this datapack/mod!
+
 #### [⚙️ Settings](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%E2%9A%99%EF%B8%8F-Settings)
 A full list of all of the settings so you can customize your experience! 
 
