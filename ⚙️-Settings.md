@@ -1,4 +1,4 @@
-Here are all the settings the datapack currently has (you can check the configuration by pressing "Esc" -> "Data Packs..." -> "Humanoid Villagers" -> "Config..."):
+Here are all the settings the datapack currently has (you can check the configuration by pressing in-game "Esc" -> "Data Packs..." -> "Humanoid Villagers" -> "Config..."):
 
 ### "Human skins will be selected from"
 - Default: `Players that have joined this world and random ones`
