@@ -1,4 +1,4 @@
-#### Q: Why the villagers (humans) don't have their texture?
+#### Q: Why the villagers (humans) don't have their custom skin?
 
 A: If you are using the datapack version you also NEED to use the resourcepack, go to "[Versions](https://modrinth.com/datapack/humanoid-villagers/versions)" > Click on the version you are using > Download the resourcepack. If you are instead using the mod version you don't need to use it, but if you are having problems, maybe download it and use it in top of your `Enabled Resourcepacks` list.
 
