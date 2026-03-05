@@ -147,8 +147,7 @@ data modify storage humvil:pool conversations append value [{"participant":1,"te
 #             "participant": 2,
 #             "text": "'Bye World!'"
 #         }
-#     ]
-# }
+# ]
 # "humvil:pool conversations": An array containing every line of the dialog
 # ├── participant: Which participant will say that line
 # └── text: The actual line to say
