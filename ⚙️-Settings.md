@@ -1,4 +1,9 @@
-Here are all the settings the datapack currently has (you can check the configuration by pressing in-game "Esc" -> "Data Packs..." -> "Humanoid Villagers" -> "Config..."):
+You can check the **default** configuration by:
+- Pressing in-game "Esc" -> "Data Packs..." -> "Humanoid Villagers" -> "Config..."
+or...
+- Running `/trigger humvil.open_dialog` -> "Config..."
+
+Here are all the settings the datapack currently has:
 
 ### "Human skins will be selected from"
 - Default: `Players that have joined this world and random ones`
