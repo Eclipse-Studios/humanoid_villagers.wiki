@@ -3,6 +3,8 @@ You can check the **default** configuration by:
 or...
 - Running `/trigger humvil.open_dialog` -> "Config..."
 
+<hr/>
+
 Here are all the settings the datapack currently has:
 
 ### "Human skins will be selected from"
