@@ -3,6 +3,8 @@ Sadly, there are some things that are compatible with this project, we always tr
 - [Essential Mod](https://modrinth.com/mod/essential).
 - [Paper](https://papermc.io/).
 
+If you are experiencing a bug and you are think that it isn't being caused by an incompatibility, then feel free to open a bug report over `#bugs` in our [discord server](https://discord.gg/4pYjW9btNc).
+
 <hr/>
 
 <details>
