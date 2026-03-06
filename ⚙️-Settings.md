@@ -1,6 +1,8 @@
 You can check the **default** configuration by:
 - Pressing in-game "Esc" -> "Data Packs..." -> "Humanoid Villagers" -> "Config..."
+
 or...
+
 - Running `/trigger humvil.open_dialog` -> "Config..."
 
 <hr/>
