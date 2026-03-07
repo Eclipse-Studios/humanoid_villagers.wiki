@@ -10,6 +10,10 @@ A: Sadly, those type of mods don't add support for datapacks to add new things t
 
 A: This datapack doesn't work on older versions than 1.21.9, this is because all of the new Mannequin entity added in that version which this datapack 100% relies on. So, sadly this datapack won't be backported to older versions.
 
+#### Q: Is this compatible with other mods that add new villager professions?
+
+A: Yes! This datapack is 100% compatible with mods that add new professions to villagers. It has been tested with multiple popular mods of that type and it works perfectly fine.
+
 #### Q: Can I modify the datapack and redistribute it?
 
 A: Yes you can, but only if you say who the original creator is ([Eclipse Studios](https://discord.gg/X2NTE7hkq8)) and if you link the [original Modrinth page](https://modrinth.com/datapack/humanoid-villagers) somewhere noticeable in the project. And you need to specify **CLEARLY** in your project that it is a modified version of ours.
