@@ -18,6 +18,10 @@ A: Yes! This datapack is 100% compatible with mods that add new professions to v
 
 A: `Fresh Animations` animates only mobs, not players, and because this datapack replaces villagers with *players*, you would need to use a resourcepack that animates the player, such as [Fresh Moves](https://modrinth.com/project/slufHzC2) or [Detailed Animations](https://modrinth.com/project/9pR04wDX) (both have been tested and work perfectly fine with this datapack).
 
+#### Q: I'm a modpack creator and I would like to include this datapack/mod in my modpack, can I include it?
+
+A: Of course! You can use this datapack/mod in any modpack freely without needing to credit us or the datapack itself.
+
 #### Q: Can I modify the datapack and redistribute it?
 
 A: Yes you can, but only if you say who the original creator is ([Eclipse Studios](https://discord.gg/X2NTE7hkq8)) and if you link the [original Modrinth page](https://modrinth.com/datapack/humanoid-villagers) somewhere noticeable in the project. And you need to specify **CLEARLY** in your project that it is a modified version of ours.
