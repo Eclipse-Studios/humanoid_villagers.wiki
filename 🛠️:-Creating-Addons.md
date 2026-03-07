@@ -55,7 +55,7 @@ My Addon Datapack/
 ```
 
 > [!WARNING]  
-> You need to follow the `humvil`'s namespace structure **1:1** in order for the datapack to add your changes to the pool, the `my_namespace` structure can be whatever you want, but this structure is recommended for keeping everything organised.
+> You need to follow the `humvil`'s namespace structure **1:1** in order for the datapack to add your changes to the pool, the `my_namespace` structure can be whatever you want, but this structure is recommended for keeping everything organized.
 > Obviously, you only need to follow the structure you need, for example, if you only want to add names you can skip creating the skins and conversation directories and files.
 
 The folder `my_namespace` need to be named as a namespace, in other words, like an id that no other datapack *should* also use (no spaces nor caps), so think about something unique. For example, the namespace for this datapack is `humvil`, so you could for example use `humvil_mex_names` if your addon adds mexican names (you get the idea).
