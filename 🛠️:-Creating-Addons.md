@@ -53,9 +53,12 @@ My Addon Datapack/
                             ├── slim.json
                             └── wide.json
 ```
-Obviously, you only need to follow the structure you need, for example, if you only want to add names you don't need to also create the other folders and files.
 
-The folder `my_namespace` need to be named as a namespace, in other words, like an id that no other datapack *should* also use (no spaces nor caps), so think in something unique. For example, the namespace for this datapack is `humvil`, so you could for example use `humvil_mex_names` if your addon adds mexican names (you get the idea).
+> [!WARNING]  
+> You need to follow the `humvil`'s namespace structure **1:1** in order for the datapack to add your changes to the pool.
+> Obviously, you only need to follow the structure you need, for example, if you only want to add names you can skip creating the skins and conversation directories and files.
+
+The folder `my_namespace` need to be named as a namespace, in other words, like an id that no other datapack *should* also use (no spaces nor caps), so think about something unique. For example, the namespace for this datapack is `humvil`, so you could for example use `humvil_mex_names` if your addon adds mexican names (you get the idea).
 
 # Second: Add your custom content
 
