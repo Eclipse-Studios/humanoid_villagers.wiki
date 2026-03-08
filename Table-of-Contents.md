@@ -24,5 +24,8 @@ Just the list of the authors of the project.
 #### [❤️ Credits](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%E2%9D%A4%EF%B8%8F-Credits)
 List of people who have helped bring the project to life!
 
+#### [🗑️ Uninstall Guide](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%F0%9F%97%91%EF%B8%8F-Uninstall-Guide)
+A very simple uninstall guide to uninstall the datapack/mod from your world/server.
+
 #### [🐛 Bug Report & 💡 Suggestions](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%F0%9F%90%9B-Bug-Report-&-%F0%9F%92%A1-Suggestions)
 Have any bugs or any suggestions? Let us know!
