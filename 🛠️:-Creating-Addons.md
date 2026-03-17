@@ -28,7 +28,7 @@ My Addon Datapack/
     │                   └── slim.mcfunction
     └── humvil/
         └── tags/
-            └── functions/
+            └── function/
                 └── pool/
                     ├── conversations/
                     │   ├── 1_participant.json
