@@ -4,7 +4,7 @@ A: If you are using the datapack version you also NEED to use the resourcepack, 
 
 #### Q: I can't seem to be able to conversate with villagers!
 
-A: In order to conversate with villagers you need to be close enough (~20 blocks or less) to at least 1 villager and it will randomly start a conversation at some point; right clicking them doesn't trigger one yet, but it is planned for a future update! Also, if you feel like they take too long to start a conversation, you can change how often one is triggered in the config, you can learn more about the configuration in [⚙️ Settings](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%E2%9A%99%EF%B8%8F-Settings).
+A: In order to conversate with villagers you need to be close enough (~20 blocks or less) to at least 1 villager and it will randomly start a conversation at some point; right clicking them doesn't trigger one yet, but it is planned for a future update! Also, if you feel like they take too long to start a conversation, you can change how often one is triggered in the config, you can learn more about the configuration in "[⚙️ Settings](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%E2%9A%99%EF%B8%8F-Settings)".
 
 #### Q: Doesn't seems like it has compatibility with JEI/REI...!
 
