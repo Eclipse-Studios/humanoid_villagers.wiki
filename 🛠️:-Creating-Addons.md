@@ -1,6 +1,8 @@
 Here you can find a in-depth guide about how to make a datapack that adds new skins, names and conversations to this project!
 
 # First: Create a Datapack
+If it is you first time creating a datapack, you can check [this](https://youtu.be/E0BLq5Ll37c) tutorial that explains how to create one for beginners, and if you talk spanish you check [my own tutorial](https://youtu.be/krh_s0ZDvV4) on the topic! But make sure to read the description as there are some things that are now outdated.
+
 You would need to create a datapack for the minecraft version you would like this addon to be available (1.21.9+), I suggest following the following structure:
 
 ```
