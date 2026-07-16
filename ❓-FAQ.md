@@ -2,6 +2,10 @@
 
 A: If you are using the datapack version you also NEED to use the resourcepack, go to "[Versions](https://modrinth.com/datapack/humanoid-villagers/versions)" > Click on the version you are using > Download the resourcepack. If you are instead using the mod version you don't need to use it, but if you are having problems, maybe download it and use it in top of your `Enabled Resourcepacks` list.
 
+#### Q: I can't seem to be able to conversate with villagers!
+
+A: In order to conversate with villagers you need to be close enough (~20 blocks or less) to at least 1 villager and it will randomly start a conversation at some point; right clicking them doesn't trigger one yet, but it is planned for a future update! Also, if you feel like they take too long to start a conversation, you can change how often one is triggered in the config, you can learn more about the configuration in [⚙️ Settings](https://github.com/Eclipse-Studios/humanoid_villagers/wiki/%E2%9A%99%EF%B8%8F-Settings).
+
 #### Q: Doesn't seems like it has compatibility with JEI/REI...!
 
 A: Sadly, those type of mods don't add support for datapacks to add new things to their menus, so that's why this wiki exist, to try to cover every possible piece of information you may need about this project that isn't available in-game and more!
